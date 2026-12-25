@@ -6,7 +6,7 @@
       { pkgs, ... }:
       {
         home.packages = [
-          (pkgs.callPackage ../prism-launcher.nix {})
+          pkgs.prismlauncher
           pkgs.discord
           pkgs.obs-studio
         ];
