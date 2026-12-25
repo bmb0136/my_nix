@@ -47,6 +47,12 @@
           ./manta
           ./bundles/server.nix
         ];
+        laptop = mkBaseModule [
+          ./laptop
+          ./bundles/laptop.nix
+          ../apps/bundles/coding.nix
+          ../apps/zerotier.nix
+        ];
       };
     nixosConfigurations =
       let
@@ -73,6 +79,10 @@
           manta = {
             system = "x86_64-linux";
             users = [ "jelly" ];
+          };
+          laptop = {
+            system = "x86_64-linux";
+            users = [ "brandon" ];
           };
         };
       in
