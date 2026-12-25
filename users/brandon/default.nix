@@ -1,11 +1,11 @@
 { config, ... }:
 {
-  sops.secrets.brandon-password.neededForUsers = true;
+  #sops.secrets.brandon-password.neededForUsers = true;
   users.users.brandon = {
     isNormalUser = true;
     home = "/home/brandon";
     description = "Brandon Buckley";
-    hashedPasswordFile = config.sops.secrets.brandon-password.path;
+    #hashedPasswordFile = config.sops.secrets.brandon-password.path;
     extraGroups = [
       "wheel"
       "networkmanager"
