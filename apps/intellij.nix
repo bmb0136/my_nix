@@ -18,7 +18,7 @@
     [
       (mkIde {
         name = "idea";
-        pkg = jetbrains.idea-oss;
+        pkg = jetbrains.idea;
         plugins = [
           "com.demonwav.minecraft-dev"
           "IdeaVIM"
